@@ -4,7 +4,7 @@
 *.o
 *.obj
 examples/presence/presence
-examples/**/presence
+examples/*/presence
 
 # Discord SDK binaries — users supply their own, never commit them
 lib/windows/*.dll
