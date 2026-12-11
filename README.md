@@ -30,7 +30,7 @@ git clone https://github.com/Meywy/odin-discord-sdk libs/odin-discord-sdk
 Then import it directly:
 
 ```odin
-import discord "libs/odin-discord-sdk"
+import discord "libs/odin-discord-sdk/src"
 ```
 
 Or expose it through a collection:
@@ -40,7 +40,7 @@ odin build . -collection:ext=libs
 ```
 
 ```odin
-import discord "ext:odin-discord-sdk"
+import discord "ext:odin-discord-sdk/src"
 ```
 
 ## Supply the Discord SDK binary
@@ -75,7 +75,7 @@ The SDK binaries are git-ignored, so you won't accidentally commit them. On Linu
 package main
 
 import "core:time"
-import discord "libs/odin-discord-sdk"
+import discord "libs/odin-discord-sdk/src"
 
 APPLICATION_ID :: 123456789012345678 // replace with your own from the Developer Portal
 
@@ -144,11 +144,11 @@ your own).
 
 ## Verifying the bindings
 
-The bindings in `discord.odin` and `types.odin` mirror the Social SDK C header
+The bindings in `src/discord.odin` and `src/types.odin` mirror the Social SDK C header
 (`cdiscord.h`) — including the `{ptr, size}` `String` layout, single-pointer
 opaque handles (`Client`, `Activity`, `Client_Result`), and `Activity_Types`
 enum values. If you update to a newer SDK version and something changes in
-`cdiscord.h`, update `discord.odin` and `types.odin` only; the rest of the
+`cdiscord.h`, update `src/discord.odin` and `src/types.odin` only; the rest of the
 library is built on top.
 
 ## License
