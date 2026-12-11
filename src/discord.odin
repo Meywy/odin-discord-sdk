@@ -1,11 +1,11 @@
 package discord
 
 when ODIN_OS == .Windows {
-	foreign import lib "lib/windows/discord_partner_sdk.lib"
+	foreign import lib "../lib/windows/discord_partner_sdk.lib"
 } else when ODIN_OS == .Linux {
-	foreign import lib "lib/linux/libdiscord_partner_sdk.so"
+	foreign import lib "../lib/linux/libdiscord_partner_sdk.so"
 } else when ODIN_OS == .Darwin {
-	foreign import lib "lib/macos/libdiscord_partner_sdk.dylib"
+	foreign import lib "../lib/macos/libdiscord_partner_sdk.dylib"
 } else {
 	#panic("discord: unsupported OS")
 }
