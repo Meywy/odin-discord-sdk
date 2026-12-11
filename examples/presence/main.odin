@@ -2,9 +2,9 @@ package main
 
 import "core:fmt"
 import "core:time"
-import discord "../.."
+import discord "../../src"
 
-APPLICATION_ID :: 1580661441134862570 // replace with your own from the Developer Portal
+APPLICATION_ID :: 1431746083104493732 // replace with your own from the Developer Portal
 
 main :: proc() {
 	if err := discord.init(APPLICATION_ID); err != .None {
